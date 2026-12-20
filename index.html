@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talk to Nico — Travel With Naydu Sports &amp; Entertainment</title>
+<style>
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0d1b2e;color:#f5f0e1;text-align:center;padding:24px}
+  img.logo{max-width:300px;width:80%}
+  img.avatar{max-width:340px;width:85%;border-radius:16px;margin-top:12px}
+  h1{color:#d4af37;font-size:28px;margin:12px 0 4px}
+  p{font-size:18px;max-width:560px;margin:12px auto;line-height:1.45}
+  .btn{display:inline-block;background:#6b6b6b;color:#fff;font-size:20px;font-weight:bold;
+       padding:16px 32px;border-radius:12px;text-decoration:none;margin:16px 0;border:0;cursor:not-allowed}
+  .note{background:#12283f;border:2px solid #d4af37;border-radius:12px;padding:14px;max-width:560px;margin:16px auto;font-size:16px}
+</style>
+</head>
+<body>
+  <img class="logo" src="logo.png" alt="Travel With Naydu Sports &amp; Entertainment">
+  <h1>Talk to Nico</h1>
+  <p><strong>Your host for sports &amp; entertainment travel.</strong><br>
+  Tell Nico the event you are dreaming about — he gathers your trip details and brings the BOLEY specialist for your event into the same call.</p>
+  <p><em>Tu anfitrión para viajes de deportes y entretenimiento. Cuéntale a Nico el evento que sueñas — él reúne los detalles de tu viaje y trae al especialista BOLEY de tu evento a la misma llamada.</em></p>
+
+  <img class="avatar" src="avatar.png" alt="Nico — Travel With Naydu Sports &amp; Entertainment">
+
+  <!-- BRAIN CONNECTION POINT: this button starts the LiveKit / LemonSlice call.
+       Worker config: nico (separate from Boley run61) — agent name "nico-agent",
+       LemonSlice avatar NICO AIRPORT LOUNGE V2 agent_1374828aeec0c1d5.
+       Calls are PAUSED (NICO_PAUSED) until Naydu unpauses them; the token
+       route in app/api/get-express-token refuses dispatch while paused. -->
+  <button class="btn" id="startCall" disabled>Start My Video Call with Nico — Coming Soon</button>
+
+  <div class="note">📷 Please keep your <strong>camera ON</strong> during the call.<br>
+  <em>Por favor mantén tu cámara encendida durante la llamada.</em></div>
+
+  <p>Accessibility Is the New Luxury™ — Travel With Naydu Sports &amp; Entertainment LLC</p>
+</body>
+</html>
